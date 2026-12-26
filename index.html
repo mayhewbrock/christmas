@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4b2f1e">
+<title>A letter for you</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=IM+Fell+English:ital@0;1&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="scene" aria-label="A bouquet of blue carnations"></canvas>
+<article id="letter">
+  <header>
+    <h1><span id="greeting"></span> <span id="to"></span>,</h1>
+    <button id="stamp" aria-label="Open the stamp"><canvas id="mini" width="300" height="360"></canvas><span>with love</span></button>
+  </header>
+  <p id="message"></p>
+  <footer><span id="signoff"></span><strong id="from"></strong></footer>
+</article>
+<p id="hint"></p>
+<button id="replay" hidden>Read it again</button>
+<script src="message.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
